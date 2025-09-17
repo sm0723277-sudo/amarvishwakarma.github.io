@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>tv pc लॉन्चर — Official Download</title>
+  <style>
+    :root{--bg1:#0f1724;--bg2:#0b74de;--card:#0b1220}
+    body{margin:0;font-family:Arial,Helvetica,sans-serif;background:linear-gradient(180deg,var(--bg1),#05203a);color:#fff;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:20px}
+    .card{width:100%;max-width:620px;background:linear-gradient(180deg,rgba(255,255,255,0.03),rgba(255,255,255,0.02));border-radius:14px;padding:28px;box-shadow:0 8px 30px rgba(2,6,23,0.6);text-align:center}
+    h1{margin:0 0 8px;font-size:22px}
+    p.lead{margin:6px 0 18px;color:#d1e8ff;line-height:1.4}
+    #timer{font-weight:700;font-size:18px;margin-top:6px}
+    .btn{display:inline-block;margin-top:18px;padding:14px 22px;border-radius:10px;background:#fff;color:var(--bg1);font-weight:700;text-decoration:none;opacity:0.45;pointer-events:none;transition:all .25s}
+    .btn.active{opacity:1;pointer-events:auto;transform:translateY(-2px)}
+    .small{font-size:13px;color:#bcd4ff;margin-top:12px}
+    .legal{font-size:12px;color:#b6c8db;margin-top:16px;background:rgba(255,255,255,0.02);padding:10px;border-radius:8px;text-align:left}
+    @media(max-width:420px){.card{padding:18px}h1{font-size:20px}}
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>🚀 tv pc लॉन्चर — Official</h1>
+    <p class="lead">नीचे दिए बटन पर क्लिक करके आप Official Play Store पेज पर जा सकते हैं। सुरक्षा के लिए 10 सेकंड इंतज़ार करें — उसके बाद डाउनलोड/ओपन बटन सक्रिय होगा।</p>
+
+    <div id="timer">कृपया 10 सेकंड प्रतीक्षा करें...</div>
+
+    <!-- Official Play Store link provided -->
+    <a id="downloadBtn" class="btn" href="https://play.google.com/store/apps/details?id=com.binary.hyperdroid" target="_blank" rel="noopener">
+      Open on Play Store — tv pc लॉन्चर
+    </a>
+
+    <div class="small">यदि बटन काम न करे तो ऊपर वाले लिंक को खोलें।</div>
+
+    <div class="legal">
+      <strong>⚠️ Legal & Safety:</strong>
+      यह लिंक Official Play Store का है। हम cracked/modded APKs साझा नहीं करते। किसी भी अनऑफ़िशियल फ़ाइल को इंस्टॉल करने से पहले सावधानी बरतें।
+    </div>
+  </div>
+
+  <script>
+    // 10-second countdown then activate button
+    (function(){
+      let t = 10;
+      const timerEl = document.getElementById('timer');
+      const btn = document.getElementById('downloadBtn');
+
+      const iv = setInterval(() => {
+        t--;
+        if (t > 0) {
+          timerEl.textContent = `कृपया ${t} सेकंड प्रतीक्षा करें...`;
+        } else {
+          clearInterval(iv);
+          timerEl.textContent = 'डाउनलोड/ओपन के लिए नीचे क्लिक करें';
+          btn.classList.add('active');
+        }
+      }, 1000);
+    })();
+  </script>
+</body>
+</html>
